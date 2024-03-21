@@ -1,4 +1,4 @@
-Those are the versions of my libraries, if you're struggling to get it to compile, you should try them out, as it's confirmed that they're functional on the experimental branch (VS Char 0.4-Revitilized Alpha 1):
+Those are the versions of my libraries, if you're struggling to get it to compile, you should try them out, as it's confirmed that they're functional on the experimental branch (VS Char 0.4-0.5):
 
 [Haxe 4.2.5](https://haxe.org/download/version/4.2.5/)
 
