@@ -29,3 +29,5 @@ If you want to install a specific version of Haxe's default libraries (like Flix
 (only if you've already installed them, else, use something like
 `haxelib install flixel 5.2.2`
 )
+
+anything that works in psych 0.7.1h also works here so yeah
