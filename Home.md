@@ -12,7 +12,7 @@ Those are the versions of my libraries, if you're struggling to get it to compil
 
 `flixel: 5.2.2`
 
-`SScript: 6.1.80 (VERSION NOT AVAILABLE ANYMORE, USE 5.2.0 AND IGNORE THE HAXE 5.3.x WARNING, ITS FINE)`
+`SScript:` ~6.1.80~ (VERSION NOT AVAILABLE ANYMORE, USE 5.2.0 AND IGNORE THE HAXE 5.3.x WARNING, ITS FINE)
 
 `tjson: 1.4.0`
 
