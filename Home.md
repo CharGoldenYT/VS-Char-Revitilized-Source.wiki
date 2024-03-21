@@ -24,10 +24,9 @@ Those are the versions of my libraries, if you're struggling to get it to compil
 
 `openfl: 9.2.1`
 
-If you want to install a specific version of Haxe's default libraries (like Flixel for example), use haxelib set library version, here's an example:
+If you want to install a specific version of Haxe's default libraries (like Flixel for example), use `haxelib set library version`, here's an example:
 `haxelib set flixel 5.2.2`
 (only if you've already installed them, else, use something like
-`haxelib install flixel 5.2.2`
-)
+`haxelib install flixel 5.2.2` though they both work regardless so eh)
 
 anything that works in psych 0.7.1h also works here so yeah
