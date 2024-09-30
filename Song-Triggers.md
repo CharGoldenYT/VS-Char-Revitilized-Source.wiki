@@ -32,6 +32,8 @@ if in HScript: `doTrigger(songTrigger:String, strumTime:Float, value1:Float, val
 
 # Examples - doTrigger
 
+# test ?
+
 Example in lua:
 
 ```lua
