@@ -3,29 +3,29 @@
 
 ### any links that re-link to the homepage have yet to be made!
 
-> # [Home Page](VS-Char-Revitalized-Wiki-Homepage.md)
+> # [Home Page](VS-Char-Revitalized-Wiki-Homepage)
 
-> # [Song Triggers](Song-Triggers.md)
+> # [Song Triggers](Song-Triggers)
 
-> [songNameToTrigger(songName, isEventPushed)](VS-Char-Revitalized-Wiki-Homepage.md)
+> [songNameToTrigger(songName, isEventPushed)](VS-Char-Revitalized-Wiki-Homepage)
 
-> [doTrigger(songTrigger, strumTime, value1, value2)](Song-Triggers.md#since-vs-char-revitalized-vindev-1)
+> [doTrigger(songTrigger, strumTime, value1, value2)](Song-Triggers#since-vs-char-revitalized-vindev-1)
 
-> [Examples - doTrigger](Song-Triggers.md#examples---dotrigger)
+> [Examples - doTrigger](Song-Triggers#examples---dotrigger)
 
-> [Examples - songNameToTrigger](VS-Char-Revitalized-Wiki-Homepage.md)
+> [Examples - songNameToTrigger](VS-Char-Revitalized-Wiki-Homepage)
 
-> # [Custom States (WORK IN PROGRESS)](VS-Char-Revitalized-Wiki-Homepage.md)
+> # [Custom States (WORK IN PROGRESS)](VS-Char-Revitalized-Wiki-Homepage)
 
-> [Basics](VS-Char-Revitalized-Wiki-Homepage.md)
+> [Basics](VS-Char-Revitalized-Wiki-Homepage)
 
-> [Advanced Functions](VS-Char-Revitalized-Wiki-Homepage.md)
+> [Advanced Functions](VS-Char-Revitalized-Wiki-Homepage)
 
-> [Overwriting Existing States](VS-Char-Revitalized-Wiki-Homepage.md)
+> [Overwriting Existing States](VS-Char-Revitalized-Wiki-Homepage)
 
-> # [Funny ToDo List](Todo-List.md)
+> # [Funny ToDo List](Todo-List)
 
-> # [Credits](Credits.md)
+> # [Credits](Credits)
 
 >[!NOTE]
 > Char's Wiki Sidebar v1.2h
