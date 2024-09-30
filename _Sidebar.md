@@ -1,28 +1,31 @@
-***VS Char Revitalized official WIKI***
+<!-- The resulting file is seperated as line\n\nline so that no formatting issues can occur like things on a newline staying on the previous line -->
+# ***VS Char Revitalized official (DevBranch) WIKI***
 
 ### any links that re-link to the homepage have yet to be made!
 
-> # [Home Page](https://github.com/CharGoldenYT/VS-Char-Revitilized-Source/wiki/VS-Char-Revitalized-Wiki-Homepage)
+> # [Home Page](VS-Char-Revitalized-Wiki-Homepage.md)
 
-> # [Song Triggers](https://github.com/CharGoldenYT/VS-Char-Revitilized-Source/wiki/Song-Triggers)
+> # [Song Triggers](Song-Triggers.md)
 
-> [songNameToTrigger(songName, isEventPushed)](https://github.com/CharGoldenYT/VS-Char-Revitilized-Source/wiki/VS-Char-Revitalized-Wiki-Homepage)
+> [songNameToTrigger(songName, isEventPushed)](VS-Char-Revitalized-Wiki-Homepage.md)
 
-> [doTrigger(songTrigger, strumTime, value1, value2)](https://github.com/CharGoldenYT/VS-Char-Revitilized-Source/wiki/Song-Triggers#since-vs-char-revitalized-vindev-1)
+> [doTrigger(songTrigger, strumTime, value1, value2)](Song-Triggers.md#since-vs-char-revitalized-vindev-1)
 
-> [Examples - doTrigger](https://github.com/CharGoldenYT/VS-Char-Revitilized-Source/wiki/Song-Triggers#examples---dotrigger)
+> [Examples - doTrigger](Song-Triggers.md#examples---dotrigger)
 
-> # [Custom States (WORK IN PROGRESS)](https://github.com/CharGoldenYT/VS-Char-Revitilized-Source/wiki/VS-Char-Revitalized-Wiki-Homepage)
+> [Examples - songNameToTrigger](VS-Char-Revitalized-Wiki-Homepage.md)
 
-> [Basics](https://github.com/CharGoldenYT/VS-Char-Revitilized-Source/wiki/VS-Char-Revitalized-Wiki-Homepage)
+> # [Custom States (WORK IN PROGRESS)](VS-Char-Revitalized-Wiki-Homepage.md)
 
-> [Advanced Functions](https://github.com/CharGoldenYT/VS-Char-Revitilized-Source/wiki/VS-Char-Revitalized-Wiki-Homepage)
+> [Basics](VS-Char-Revitalized-Wiki-Homepage.md)
 
-> [Overwriting Existing States](https://github.com/CharGoldenYT/VS-Char-Revitilized-Source/wiki/VS-Char-Revitalized-Wiki-Homepage)
+> [Advanced Functions](VS-Char-Revitalized-Wiki-Homepage.md)
 
-> # [Funny ToDo List](https://github.com/CharGoldenYT/VS-Char-Revitilized-Source/wiki/Todo-List)
+> [Overwriting Existing States](VS-Char-Revitalized-Wiki-Homepage.md)
 
-> # [Credits](https://github.com/CharGoldenYT/VS-Char-Revitilized-Source/wiki/Credits)
+> # [Funny ToDo List](Todo-List.md)
 
-This Sidebar was created by Char.
-> Char's Wiki Sidebar v1.0 - VS Char Revitalized Wiki v2
+> # [Credits](Credits.md)
+
+>[!NOTE]
+> Char's Wiki Sidebar v1.2h

@@ -1,1 +1,1 @@
-> VS Char Revitalized Wiki v2 - Actually using the wiki for something lmao
+> VS Char Revitalized Wiki v2.1h
