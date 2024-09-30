@@ -1,4 +1,4 @@
-# ***VS Char Revitalized official (DevBranch) WIKI***
+# ***VS Char Revitalized official WIKI***
 
 > # [Home Page](vs-char-revitalized-wiki-homepage)
 
