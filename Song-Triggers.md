@@ -15,7 +15,7 @@ if in HScript: `songNameToTrigger(songName:String)`
 - This isn't neccassary to put in your scripts, but useful if you wanna make sure a song's triggers will actually trigger.
 
 
-### `doTrigger(songTrigger, strumTime, value1, value2)/t`
+### `doTrigger(songTrigger, strumTime, value1, value2)`
 
 if in HScript: `doTrigger(songTrigger:String, strumTime:Float, value1:Float, value2:Dynamic)`
 
