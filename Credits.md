@@ -1,0 +1,1 @@
+[Mario's Madness Team](https://gamebanana.com/mods/359554) | The idea of having an event for hardcoded events
