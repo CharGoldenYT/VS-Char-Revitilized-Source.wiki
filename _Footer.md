@@ -1,1 +1,1 @@
-# Insert funny footer here!
+> VS Char Revitalized Wiki v2 - Actually using the wiki for something lmao

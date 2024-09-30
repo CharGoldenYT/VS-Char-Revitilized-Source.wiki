@@ -23,3 +23,6 @@
 > # [Funny ToDo List](https://github.com/CharGoldenYT/VS-Char-Revitilized-Source/wiki/Todo-List)
 
 > # [Credits](https://github.com/CharGoldenYT/VS-Char-Revitilized-Source/wiki/Credits)
+
+This Sidebar was created by Char.
+> Char's Wiki Sidebar v1.0 - VS Char Revitalized Wiki v2
